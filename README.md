@@ -1,13 +1,3 @@
-<!-- GitHub Profile README for Aakashsajjad095 -->
-
-<h1 align="center">Hi, I'm Aakash Sajjad 👋</h1>
-
-<p align="center">
-  <img src="https://github.com/Aakashsajjad095.png" width="120" alt="Aakash Sajjad's Avatar" style="border-radius:50%;">
-</p>
-
----
-
 ## 💫 About Me
 
 As a results-driven **Senior Mobile Engineer**, I architect and deliver robust, scalable, and maintainable mobile solutions with a focus on **React Native** and modern web technologies. My experience spans the full software development lifecycle, where I blend technical excellence with business acumen to create transformative digital products. I am a committed open-source contributor, a technical mentor, and an advocate for engineering best practices. My passion is optimizing user experiences and leading teams to build secure, performant, and innovative mobile apps that make a difference.
