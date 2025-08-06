@@ -1,11 +1,12 @@
 ## 💫 About Me
 
-As a results-driven **Senior Mobile Engineer**, I architect and deliver robust, scalable, and maintainable mobile solutions with a focus on **React Native** and modern web technologies. My experience spans the full software development lifecycle, where I blend technical excellence with business acumen to create transformative digital products. I am a committed open-source contributor, a technical mentor, and an advocate for engineering best practices. My passion is optimizing user experiences and leading teams to build secure, performant, and innovative mobile apps that make a difference.
+As a **Senior Mobile Engineer**, I specialize in building robust mobile applications with a focus on **React Native** and **React.js**. My expertise lies in developing high-quality, scalable, and secure solutions that meet business and technical requirements.
 
-- **Architected and shipped cross-platform mobile apps** impacting thousands of users.
-- **Led and mentored engineering teams**, fostering a culture of continuous learning, code quality, and collaboration.
-- **Active in the tech community:** published open-source libraries, technical blogs, and participated in knowledge sharing.
-- **Skilled in DevOps practices and CI/CD**, ensuring rapid, reliable, and automated delivery of software.
+- Significant open-source contributions through libraries and blogs.
+- Passionate about optimizing app performance and seamless user experiences.
+- Experienced in mentoring teams and driving best practices.
+- Skilled in mobile app architecture, cloud-based solutions, and modern workflows.
+- Advocate for CI/CD, code quality, and continuous learning.
 
 ---
 
